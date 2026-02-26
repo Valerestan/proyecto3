@@ -14,7 +14,7 @@ function calculo(R) {
 
 function calcularArea() {
   /*Prueba unitaria 2
-  console.log("Hola desde js");*/
+  console.log("Hola desde js");*/Ñ
 
   let radio = document.getElementById("radio").value;
   let resultado = document.getElementById("resultado");
